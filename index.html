@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebGIS Sidoarjo - Aksesibilitas Fasilitas Publik | Hafiz Briliasnyah</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <button id="sidebar-toggle" aria-label="Buka/tutup panel">☰</button>
+  <aside id="sidebar">
+    <header>
+      <h1>WebGIS Sidoarjo</h1>
+      <p class="sub">Aksesibilitas Fasilitas Publik &amp; Transportasi<br>Kecamatan Sidoarjo, Jawa Timur</p>
+      <p class="author">Hafiz Briliasnyah · NRP 3125600019 · D4 IT A<br>Workshop Sistem Informasi Geografis (TI044102)</p>
+    </header>
+
+    <section>
+      <h2>Pencarian</h2>
+      <input type="search" id="search" placeholder="Cari fasilitas / stasiun / kelas..." autocomplete="off" />
+      <ul id="search-results"></ul>
+    </section>
+
+    <section>
+      <h2>Legenda</h2>
+      <div id="legend"></div>
+    </section>
+
+    <section>
+      <h2>Statistik</h2>
+      <ul class="stats">
+        <li>Luas kajian: <b>62,5 km²</b></li>
+        <li>Fasilitas publik: <b>137 titik</b></li>
+        <li>Area terlayani: <b>24,71 km² (39,5%)</b></li>
+        <li>Area gap: <b>37,80 km²</b></li>
+        <li>Service area 2 km: <b>16,21 km²</b></li>
+        <li>Aksesibilitas Tinggi: <b>49,5%</b></li>
+        <li>Digitasi stasiun: <b>6 objek</b></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Sumber: OpenStreetMap (ODbL), Esri World Imagery z18, DEM AWS Terrain Tiles, hasil analisis SIG.
+      Data spasial dibuat untuk keperluan akademik.</p>
+    </footer>
+  </aside>
+
+  <main id="map-wrap"><div id="map"></div></main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
